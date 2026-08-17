@@ -1,0 +1,330 @@
+/* General Reset and Global Styles */
+:root {
+    --color-primary: #007bff; /* A standard strong blue for main actions */
+    --color-secondary: #28a745; /* Green accent for CTAs */
+    --color-dark: #333;
+    --color-light: #f8f9fa;
+    --color-text: #555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    color: var(--color-text);
+    background-color: #fff;
+}
+
+/* Utilities */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px; /* Padding on the sides for responsiveness */
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: white;
+    border: none;
+}
+
+/* Button Sizing */
+.btn-large {
+    padding: 12px 40px;
+    font-size: 1.1rem;
+    margin-top: 20px;
+}
+
+/* --- Components --- */
+
+/* Navbar Styling */
+.navbar {
+    background: white;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+    position: sticky; /* Keeps nav visible on scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-primary);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--color-dark);
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--color-primary);
+}
+
+.nav-btn {
+    background-color: transparent;
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+    padding: 8px 20px;
+}
+
+/* Icon spacing inside nav buttons */
+.nav-btn svg {
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 0;
+    background: #f4f9ff; /* Very light blue background */
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    color: var(--color-dark);
+    line-height: 1.1;
+}
+
+.hero .subtitle {
+    font-size: 1.4rem;
+    color: #777;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* General Section Styling */
+.section {
+    padding: 80px 0;
+}
+
+.bg-light {
+    background-color: var(--color-light);
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 15px;
+    color: var(--color-dark);
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 60px;
+    color: #777;
+}
+
+/* Feature Grid */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    text-align: center;
+}
+
+.feature-card {
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 123, 255, 0.15);
+}
+
+.feature-card h3 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+/* Process/Steps Grid */
+.process-container {
+    text-align: center;
+}
+
+.steps-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.step-card {
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.step-number {
+    display: block;
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    font-size: 1.4rem;
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+/* CTA Section */
+.cta {
+    text-align: center;
+    padding: 80px 0;
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.cta h2 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.cta .subtitle {
+    font-size: 1.3rem;
+    opacity: 0.9;
+}
+
+/* Footer Styling */
+footer {
+    background-color: var(--color-dark);
+    color: #aaa;
+    padding: 50px 0 20px;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-col h4 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col a {
+    display: block;
+    text-decoration: none;
+    color: #aaa;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.footer-col a:hover {
+    color: white;
+}
+
+/* Media Queries (Responsiveness) */
+
+@media (max-width: 1024px) {
+    nav ul { gap: 15px; }
+    .hero h1 { font-size: 3rem; }
+    .steps-grid { flex-direction: column; gap: 40px; }
+    .step-card { width: 100%; }
+}
+
+@media (max-width: 768px) {
+    nav ul { flex-direction: column; align-items:flex-start; gap:10px; }
+    .navbar .container { flex-direction: column; gap:15px; }
+    .feature-grid, .steps-grid, .footer-grid { grid-template-columns:1fr; gap:30px !important; }
+    .step-card, .feature-card { width:100%; }
+    .cta h2 { font-size:2rem; }
+}
+
+@media (max-width: 480px) {
+    .hero h1 { font-size:2.5rem; }
+    .hero .subtitle { font-size:1.1rem; }
+    .footer-grid { flex-direction:column; text-align:center; }
+    .footer-col { padding-bottom:20px; border-bottom:1px solid #444; width:100%; }
+    .footer-col:last-child{border-bottom:none;}
+}
+
+/* Additional Styling for New Hero Elements */
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Fade‑in animation for hero section */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.hero {
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+/* Respect user preference for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .hero { animation: none; opacity: 1; }
+}
